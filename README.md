@@ -7,9 +7,9 @@ Currently teaching at NIST International School in Bangkok, Thailand.
 🍎 Teaching and Education  
 🛰 Physics and Astronomy  
 🤖 Robotics, Hardware, and Design  
-🕹️ Game Development & Indie Games  
-
-## Programming Languages & Development
+🕹️ Game Development
+  
+## Programming & Code
 🐍 Python  
 ☕ Java and JavaScript with [p5.js](https://p5js.org/)  
 👁️ HTML, CSS, Markdown, and $\LaTeX$   
