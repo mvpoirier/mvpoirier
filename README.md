@@ -1,6 +1,8 @@
 ## Hey there! 👋
-I’m Mike, and I enjoy working on things related to education, physics, and coding. Currently teaching at NIST International School in Bangkok, Thailand.
-
+I’m Mike, and I enjoy working on things related to education, physics, and coding.  
+  
+Currently teaching at NIST International School in Bangkok, Thailand.  
+  
 ## Geeky Interests 🤓
 🍎 Teaching and Education  
 🛰 Physics and Astronomy  
