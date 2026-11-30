@@ -17,7 +17,6 @@ Currently teaching at NIST International School in Bangkok, Thailand.
 
 ## Contact Me 📫  
 - Website at [mvpoirier.github.io](https://mvpoirier.github.io/)
-- Coding lessons on [Replit](https://replit.com/@mpoirier)
 - [LinkedIn](https://www.linkedin.com/in/mvpoirier8) and [YouTube](https://www.youtube.com/@mvpoiriervideo)
   
 [![Email](https://img.shields.io/badge/Contact%20me-Email-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](mailto:y02oki9hp@mozmail.com)
