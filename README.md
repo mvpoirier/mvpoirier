@@ -1,6 +1,7 @@
-## Mike Poirier
-
-Physics and science teacher at NIST International School in Bangkok, Thailand. I make free web apps for my students and for other teachers.
+## Hey there! 👋
+I’m Mike, and I enjoy working on things related to education, physics, and coding.  
+  
+Currently teaching at NIST International School in Bangkok, Thailand.  
 
 ### 🎓 For Students
 - [MVPhysics Lab](https://mvpoirier.github.io/physics-lab/): revision for IB DP Physics, SL and HL
