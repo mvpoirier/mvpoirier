@@ -4,8 +4,8 @@ I enjoy making things to help improve student learning and classroom teaching.
 ## Geeky Interests 🤓
 🍎 Teaching and Education  
 🛰 Physics and Astronomy  
-🕹️ Game Development 
 🤖 Robotics & Design  
+🕹️ Game Development  
   
 ## Software Development ⚙️
 🧠 Generative AI  
