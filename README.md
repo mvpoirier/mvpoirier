@@ -1,7 +1,5 @@
 ## Hey there! 👋
 I enjoy making things to help improve student learning and classroom teaching.
-
-I'm currently teaching physics and science at NIST International School in Bangkok, Thailand.  
   
 ## Geeky Interests 🤓
 🍎 Teaching and Education  
