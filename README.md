@@ -1,19 +1,20 @@
 ## Hey there! 👋
-I’m Mike, and I enjoy working on things related to education, physics, and coding.  
-  
-Currently teaching at NIST International School in Bangkok, Thailand.  
+I enjoy making things to help improve student learning and classroom teaching.
+
+I'm currently teaching physics and science at NIST International School in Bangkok, Thailand.  
   
 ## Geeky Interests 🤓
 🍎 Teaching and Education  
 🛰 Physics and Astronomy  
-🤖 Robotics, Hardware, and Design  
-🕹️ Game Development
+🕹️ Game Development 
+🤖 Robotics & Design  
   
-## Programming & Code
+## Software Development ⚙️
+🧠 Generative AI  
 🐍 Python  
 ☕ Java and JavaScript with [p5.js](https://p5js.org/)  
 👁️ HTML, CSS, Markdown, and $\LaTeX$   
-🧠 Generative AI  
+
 
 ## Contact Me 📫  
 - [Website](https://mvpoirier.github.io/)  
